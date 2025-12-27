@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+body{
+    background-color: #548687;
+    text-align: center;
+}
+.container {
+    height: 70vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+
+}
+.Vishal {
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+
+.box {
+    cursor: pointer;
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 2rem;
+    box-shadow: 0 0 16px rgb(0, 0, 0);
+    border: none;
+    font-size: 10vmin;
+    font-style:inherit;
+    color: rgb(173, 22, 22);
+    background-color: rgb(222, 230, 110);
+}
+
+#Reset-btn {
+    padding: 1rem;
+    font-size: 1.25rem;
+    border-radius: 1rem;
+    background-color: #191913;
+    color: white;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 0 18px rgb(0, 0, 0);
+}
+
+h1 {
+    padding-top: 20px;
+    text-decoration: underline;
+}
+
+h2{
+   text-decoration: underline;
+}
+
+span{
+    color: red;
+}
+#New-Game {
+    padding: 1rem;
+    font-size: 1rem;
+    border-radius: 1rem;
+    background-color: #3fcf46;
+    color: white;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 0 18px rgb(0, 0, 0);
+}
+ .annuncement {
+    height: 100vmin;
+    color: #fffc7f;
+    font-size: 8vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+
+
+
+
+#vkn {
+    height: 20vmin;
+}
+.hide {
+    display: none;
+}
+
+
+
+
+@media (max-width: 400px) {
+    .annuncement {
+        justify-content: center;
+        align-items: center;
+    }
+    #New-Game {
+        margin-top: 10px;
+    }
+    
+    
+}
